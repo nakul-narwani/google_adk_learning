@@ -1,0 +1,41 @@
+Agent -> model take action in a loop towards a goal (can use tools)
+
+Three properties:
+1. Tools use
+2. Autonomy over Control Flow
+3. Feedback Loop
+
+                         Goal (Task + instructions)
+                          |
+                          |
+Agent Loop ---------------|-------------------------+
+|                         |                         |
+|             call        |     write               |
+|    Tools  <----------  LLM  ---------->  Memory   |
+|           ---------->       <----------           |
+|             result              read              |
++---------------------------------------------------+
+
+
+
+Multi Agent Systems
+----------------------
+It is a setup where several AI agents work together to accomplish a task. Each agent has its own LLM, tools, and memory and loop but usually with a narrower role. They communicate with each other to exchange information and coordinate their actions.
+
+Benefits:
+1. Focus: each agent gets a short, specific prompt and only the tool it needs, so it performs better at its job.
+2. Context Limits
+3. speed
+4. check and balances: a separate reviewer agent hasn't seen how the work was produced, so it judges the output more objectively.
+
+Limits:
+1. Complexity
+2. Cost
+3. Coordination Problems
+4. Harder To Debug
+
+
+Common Patterns of MultiAgent Systems
+
+
+
