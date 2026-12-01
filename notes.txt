@@ -61,5 +61,24 @@ Common Patterns of MultiAgent Systems
            -------- Agent3 -------
           
 
-4. 
+4. Debate & Critique
+
+                      draft
+               ------------------->
+    Proposer                          Critic  --------------> Output (Final Ans)
+  (Drafts ans) <------------------ (Find Flaws)
+                     Feedback
+
+5. Peer Collaboration
+
+          Agent1
+        (Planner)
+       /        \
+      /          \
+     /            \
+    /              \
+Agent2------------ Agent3
+(coder)            (tester)
+
+
 
