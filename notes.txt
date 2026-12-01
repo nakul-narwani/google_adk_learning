@@ -36,6 +36,30 @@ Limits:
 
 
 Common Patterns of MultiAgent Systems
+---------------------------------------
+1. Orchestrator-Worker
 
+                  Task
+                   |
+                   |
+                Orchestrator  ------------->  result
+             (split and merge)
+          /         |         \
+     WorkerA      WorkerB      WorkerC      
 
+2. Sequential (Pipeline)
+
+    Agent1 -----> Agent2 ------> Agent3
+
+3. Parallel agents
+           -------- Agent1 --------
+          /                        \
+         /                          \
+    Task ---------- Agent2 ---------- Merge & Vote
+         \                          /
+          \                        /
+           -------- Agent3 -------
+          
+
+4. 
 
