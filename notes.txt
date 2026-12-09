@@ -82,3 +82,26 @@ Agent2------------ Agent3
 
 
 
+In Google ADK for Python, __init__.py turns your bot/ folder into a discoverable Python package and exposes agent.py so the ADK CLI (adk run, adk web, adk eval) can find and load your root_agent.   
+
+bot/
+├── __init__.py   # Contains: from . import agent
+├── agent.py      # Defines root_agent = Agent(...)
+└── .env          # Stores GOOGLE_API_KEY
+
+Agent discovery: When you run adk run bot or adk web from the parent directory, ADK imports bot as a module and looks for agent.root_agent. The from . import agent line inside __init__.py automatically exposes agent.py when bot is imported.
+
+3 ways to run agent in adk:
+1. terminal run -> adk run bot
+2. web interface -> adk web (default port : 8000)
+3. run the api service -> adk api_server --port 8003 (Fastapi backend)
+
+
+Tools (in Context of an Agent):
+------------------------------
+These are functions or capabilities a LLM can call to act beyond generating text. It bridges the gap between the LLM and the outside world.
+Common Kinds Of Tools:
+- information retrieval; web search, db queries, document lookup (RAG)
+- computation: calculator, code interpreter
+- file and system access: running shell commands, read and write file
+- external actions: sending email, creating calendar events, calling API
